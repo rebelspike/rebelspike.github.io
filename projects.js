@@ -1,0 +1,211 @@
+window.PROJECTS = [
+  {
+    "id": "gw",
+    "title": "GW Course Planner",
+    "category": "Personal",
+    "status": "Current",
+    "context": "Independent app · macOS",
+    "description": "A native Mac app for finding GW courses and building a weekly schedule, with calendar export and Plan Ahead integration work.",
+    "tags": [
+      "macOS",
+      "Course planning",
+      "Calendar export"
+    ],
+    "done": "Built and distributed a Mac app with course search, manual classes, conflict prompts, credit totals, and .ics calendar export. Public releases include v2.0.0.",
+    "next": "Continue university coordination for the GWeb Plan Ahead workflow. Windows repositories exist, but the accessible Windows repos are empty; a working Windows release is not confirmed.",
+    "url": "https://github.com/rebelspike/GW-Course-Planner-Releases/releases",
+    "symbol": "GW /",
+    "art": "",
+    "evidence": "Public release repository reviewed December 13, 2026. App features also reflect our development history.",
+    "role": "Independent project",
+    "linkLabel": "View Mac releases"
+  },
+  {
+    "id": "cipher",
+    "title": "CipherDrop",
+    "category": "College",
+    "status": "Unknown",
+    "context": "Computer Security · Fall 2026",
+    "description": "A browser-based encrypted file vault with controlled sharing, passkey login, and a tamper-evident activity log.",
+    "tags": [
+      "React & TypeScript",
+      "Python / FastAPI",
+      "Cryptography"
+    ],
+    "done": "The repository documents browser-side AES-256-GCM encryption, encrypted filenames, recipient-specific sharing, secure links, session controls, and an HMAC-linked audit log. Includes regression tests and local setup instructions.",
+    "next": "Final course submission status is unconfirmed. Real-browser passkey checks and an independent production security audit remain outside the documented automated coverage. This is a localhost course project.",
+    "url": "https://github.com/rebelspike/CipherDrop",
+    "symbol": "{ ↓ }",
+    "art": "darkart",
+    "evidence": "Current public README reviewed December 13, 2026. Features are documented, not independently re-tested during this portfolio review.",
+    "role": "Course project",
+    "linkLabel": "View repository"
+  },
+  {
+    "id": "peach",
+    "title": "Peach Supra: xv6 Containers",
+    "category": "College",
+    "status": "Unknown",
+    "context": "CSCI 3411 · Operating Systems",
+    "description": "An xv6 team project exploring process containers and shared memory inside an operating-system kernel.",
+    "tags": [
+      "C",
+      "xv6 / RISC-V",
+      "Shared memory"
+    ],
+    "done": "My focus: Module 1 (Container Manager) and Module 2 (Shared Memory). Development runs reported passes for container restrictions, process limits, shared-page inheritance, and shared-memory lifecycle tests.",
+    "next": "Overall project completion and final submission are unconfirmed. The course repository is not accessible through the current GitHub connection, so its latest state has not been verified.",
+    "url": "",
+    "symbol": "kernel{}",
+    "art": "blue",
+    "evidence": "Based on our project development history; repository access was unavailable during the December 13 review.",
+    "role": "Team project · Modules 1 & 2",
+    "linkLabel": "View repository"
+  },
+  {
+    "id": "regs",
+    "title": "REGS Course Registration",
+    "category": "College",
+    "status": "Unknown",
+    "context": "CS 2541W · Phase 1",
+    "description": "A role-based registration prototype for students, faculty, graduate secretaries, and administrators.",
+    "tags": [
+      "Python / Flask",
+      "SQLite",
+      "Role-based access"
+    ],
+    "done": "The README lists course registration with prerequisite and schedule checks, transcripts with GPA, faculty grading, secretary grade overrides, and admin user/course assignment tools.",
+    "next": "Phase 1 is documented as implemented; final course completion and current end-to-end test results are unconfirmed.",
+    "url": "https://github.com/rebelspike/regs-test",
+    "symbol": "REGS",
+    "art": "sand",
+    "evidence": "Public project README reviewed December 13, 2026. This is an academic prototype.",
+    "role": "Course project · Phase 1",
+    "linkLabel": "View repository"
+  },
+  {
+    "id": "algorithms",
+    "title": "Algorithms Lab Collection",
+    "category": "College",
+    "status": "Current",
+    "context": "CSCI 3212 · Algorithms · Fall 2026",
+    "description": "Python coursework covering data structures, graph algorithms, dynamic programming, and network flow.",
+    "tags": [
+      "Python",
+      "Graph algorithms",
+      "Dynamic programming"
+    ],
+    "done": "The repository contains labs 0–12. Reviewed implementations include Prim’s and Dijkstra’s algorithms; later lab notes include knapsack, LCS, maximum flow, Floyd–Warshall, and edit-distance work.",
+    "next": "Confirm full-suite results and final submission status. The repository includes instructor-provided lab materials; this entry showcases coursework, not authorship of the course curriculum.",
+    "url": "https://github.com/rebelspike/algorithms-labs-gw26",
+    "symbol": "O(n log n)",
+    "art": "blue",
+    "evidence": "README, lab directory, weighted-graph code, and Labs 11–12 notes reviewed December 13, 2026.",
+    "role": "Student implementations in course-provided labs",
+    "linkLabel": "Explore labs"
+  },
+  {
+    "id": "vex",
+    "title": "VEX Spin Up Robotics",
+    "category": "Personal",
+    "status": "Unknown",
+    "context": "Pre-college · Generals Robotics 37458A",
+    "description": "Competition robot code combining driver controls with autonomous routines for the 2023 VEX Spin Up challenge.",
+    "tags": [
+      "Python",
+      "VEX V5",
+      "Robotics"
+    ],
+    "done": "The repository includes separate controller code, an autonomous routine, and final competition code. The reviewed competition file configures the drivetrain, intake, shooter, roller, and expansion motors.",
+    "next": "Add a robot photo or demonstration and confirm the final hardware-test outcome. The presence of competition code does not confirm competition results.",
+    "url": "https://github.com/rebelspike/VEX-2023---Spin-up",
+    "symbol": "VEX /",
+    "art": "rose",
+    "evidence": "Public README and competition code reviewed December 13, 2026.",
+    "role": "Robotics team project · pre-college",
+    "linkLabel": "View robot code"
+  },
+  {
+    "id": "car",
+    "title": "Autonomous 2WD Smart Car",
+    "category": "Personal",
+    "status": "Unresolved",
+    "context": "Independent robotics project",
+    "description": "An Arduino robot that measures obstacles, scans its surroundings, and chooses a direction to drive.",
+    "tags": [
+      "Arduino / C++",
+      "Ultrasonic sensor",
+      "Motor control"
+    ],
+    "done": "Published code controls two drive motors, a servo-mounted sensor, distance scans, braking, and turning decisions.",
+    "next": "Revisit the scan-array indexing and add hardware-test evidence before calling the robot complete. The current code includes an out-of-range array read.",
+    "url": "https://github.com/rebelspike/Autonomous-Smart-Car-2WD",
+    "symbol": "scan( )",
+    "art": "",
+    "evidence": "Public README and autocar.ino reviewed December 13, 2026; hardware was not tested.",
+    "role": "Independent project",
+    "linkLabel": "View Arduino code"
+  },
+  {
+    "id": "clock",
+    "title": "M5Stack RGB Clock",
+    "category": "Personal",
+    "status": "Unknown",
+    "context": "Independent embedded project",
+    "description": "A small connected clock for the M5Stack Core2 that displays the time with RGB lighting.",
+    "tags": [
+      "Arduino",
+      "M5Stack Core2",
+      "Embedded systems"
+    ],
+    "done": "Published an Arduino sketch with setup guidance for the M5Stack Core2 and AWS Core2 hardware.",
+    "next": "Confirm the current hardware setup and add a demo. Completion and current device compatibility have not been independently verified.",
+    "url": "https://github.com/rebelspike/Time-with-RGB-for-M5Stack-Core2",
+    "symbol": "12:34",
+    "art": "sand",
+    "evidence": "Public README and repository file listing reviewed December 13, 2026.",
+    "role": "Independent project",
+    "linkLabel": "View repository"
+  },
+  {
+    "id": "multi",
+    "title": "Multi-University Planner",
+    "category": "Personal",
+    "status": "Unresolved",
+    "context": "Future direction · Planning",
+    "description": "A proposed expansion of the course planner to support multiple universities in one app.",
+    "tags": [
+      "App architecture",
+      "Planning",
+      "Course data"
+    ],
+    "done": "Outlined a five-university starting point, a remembered school selection, and settings for switching schools.",
+    "next": "Choose the initial schools and validate their data sources. No implementation or release has been confirmed.",
+    "url": "",
+    "symbol": "uni.*",
+    "art": "rose",
+    "evidence": "Planning discussion; no implementation repository was identified in the accessible GitHub list.",
+    "role": "Proposed independent project",
+    "linkLabel": "View repository"
+  },
+  {
+    "id": "wifi",
+    "title": "Wi-Fi Security Research",
+    "category": "Personal",
+    "status": "Completed",
+    "context": "Pre-college · IB research",
+    "description": "A 15-page research paper exploring Wi-Fi security and wireless-network protection.",
+    "tags": [
+      "Cybersecurity",
+      "Wi-Fi",
+      "Research"
+    ],
+    "done": "Wrote the 15-page IB research paper. This earlier research project is separate from college coursework.",
+    "next": "Add an abstract or a shareable copy of the paper. No public document link is available yet.",
+    "url": "",
+    "symbol": "(( • ))",
+    "art": "blue",
+    "evidence": "Completion reflects the research history shared for the original portfolio; the paper was not re-reviewed in this GitHub audit.",
+    "role": "Independent academic research · pre-college"
+  }
+];
