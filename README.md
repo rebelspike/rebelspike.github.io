@@ -20,9 +20,7 @@ Edit `projects.js`, then commit the change to `main`. Each object is one project
 
 The project details explain what is built, next steps, your role, a public link, and the evidence used. The public site includes summaries only, not private course source code or credentials.
 
-**Workspace tools save in the current browser only.** They do not change GitHub or the public website. Use Export JSON to back up edits. To publish an exported collection, replace the array in `projects.js` with that JSON, keeping the `window.PROJECTS =` prefix and ending semicolon, then commit.
-
-To avoid old local edits hiding a published update, use **Workspace tools → Restore published entries**. Export first if those edits matter.
+**The public site is read-only.** Adding, editing, or deleting projects requires write access to this GitHub repository. Sign in as the owner, edit `projects.js`, and commit to `main`. Visitors cannot publish changes. Search and filters only change the displayed view.
 
 ## Selection and status notes
 
