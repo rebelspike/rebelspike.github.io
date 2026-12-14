@@ -24,9 +24,9 @@ The project details explain what is built, next steps, your role, a public link,
 
 ## Selection and status notes
 
-Reviewed December 13, 2026. Featured public repositories include GW Planner releases, CipherDrop, REGS, algorithms labs, VEX robotics, the Arduino smart car, and the M5Stack clock. Peach Supra is included from prior development history; its latest repository state was inaccessible. Wi-Fi research is retained from the original portfolio. Multi-University Planner is explicitly a proposal.
+Reviewed December 13, 2026. Featured public repositories include GW Planner releases, CipherDrop, REGS, Mini-Shell, VEX robotics, the Arduino smart car, and the M5Stack clock. Peach Supra is included from prior development history; its latest repository state was inaccessible. Wi-Fi research is retained from the original portfolio. Multi-University Planner is explicitly a proposal.
 
-Template-based examples, library copies, empty repositories, and small lab repos were omitted from the featured collection. The algorithms repository contains course-provided materials; the portfolio describes student coursework rather than ownership of the curriculum.
+Template-based examples, library copies, empty repositories, and small lab repos were omitted from the featured collection. Mini-Shell includes a course-provided framework and tests; the portfolio describes the student implementation.
 
 ## Custom domain later
 

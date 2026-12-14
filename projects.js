@@ -84,25 +84,25 @@ window.PROJECTS = [
     "linkLabel": "View repository"
   },
   {
-    "id": "algorithms",
-    "title": "Algorithms Lab Collection",
+    "id": "mini-shell",
+    "title": "Mini-Shell (msh)",
     "category": "College",
-    "status": "Current",
-    "context": "CSCI 3212 · Algorithms · Fall 2026",
-    "description": "Python coursework covering data structures, graph algorithms, dynamic programming, and network flow.",
+    "status": "Unknown",
+    "context": "CSCI 2410 · Systems Programming",
+    "description": "A Unix-style shell in C that runs commands, connects programs through pipes, and manages foreground and background jobs.",
     "tags": [
-      "Python",
-      "Graph algorithms",
-      "Dynamic programming"
+      "C",
+      "Unix processes",
+      "Pipes & signals"
     ],
-    "done": "The repository contains labs 0–12. Reviewed implementations include Prim’s and Dijkstra’s algorithms; later lab notes include knapsack, LCS, maximum flow, Floyd–Warshall, and edit-distance work.",
-    "next": "Confirm full-suite results and final submission status. The repository includes instructor-provided lab materials; this entry showcases coursework, not authorship of the course curriculum.",
-    "url": "https://github.com/rebelspike/algorithms-labs-gw26",
-    "symbol": "O(n log n)",
+    "done": "Implemented command execution with fork/exec, multi-command pipelines, foreground/background tracking, jobs/fg/bg built-ins, signal handling, and output/error file redirection. The repository also includes parser code and course tests.",
+    "next": "Add a short terminal demo and confirm final assignment completion and test results. Source was reviewed for the portfolio; the shell was not re-tested in this update.",
+    "url": "https://github.com/rebelspike/mini-shell",
+    "symbol": ">_ msh",
     "art": "blue",
-    "evidence": "README, lab directory, weighted-graph code, and Labs 11–12 notes reviewed December 13, 2026.",
-    "role": "Student implementations in course-provided labs",
-    "linkLabel": "Explore labs"
+    "evidence": "Reviewed the public assignment README, source listing, and msh_execute.c on December 13, 2026. Course-provided framework and tests are credited as coursework.",
+    "role": "Student implementation · Systems Programming",
+    "linkLabel": "View Mini-Shell"
   },
   {
     "id": "vex",
