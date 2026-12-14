@@ -64,24 +64,45 @@ window.PROJECTS = [
   },
   {
     "id": "regs",
-    "title": "REGS Course Registration",
+    "title": "REGS & Student Portal — Phase 2",
     "category": "College",
-    "status": "Unknown",
-    "context": "CS 2541W · Phase 1",
-    "description": "A role-based registration prototype for students, faculty, graduate secretaries, and administrators.",
+    "status": "Completed",
+    "context": "CS 2541W · Database project · Phase 2",
+    "description": "A complete team-built university portal connecting admissions, course registration, advising, and graduation workflows.",
+    "tags": [
+      "Python / Flask",
+      "MySQL",
+      "Database integration"
+    ],
+    "done": "Integrated the APPS, REGS, and ADS systems into one application. Features include prerequisite and schedule checks, advising holds, grading, graduation review, Google sign-in, downloadable PDF transcripts, and light/dark mode. My contributions included merging most routes, helping merge the shared schema, bug testing and fixes, and some HTML pages.",
+    "next": "Course project complete. Add selected screenshots or a short project walkthrough to the portfolio.",
+    "url": "https://github.com/rebelspike/db-project",
+    "symbol": "REGS /",
+    "art": "sand",
+    "evidence": "Completion confirmed by Kamran. Phase 2 README, final team report, integrated routes, and repository structure reviewed December 13, 2026. Contributions are attributed using the report.",
+    "role": "Team project · Route integration, schema & testing",
+    "linkLabel": "View Phase 2 repository"
+  },
+  {
+    "id": "shopping-cart",
+    "title": "Shopping Cart Web Store",
+    "category": "College",
+    "status": "Completed",
+    "context": "Database coursework · Individual project",
+    "description": "A database-backed storefront with product browsing, account sign-up, a session-based cart, checkout, and order history.",
     "tags": [
       "Python / Flask",
       "SQLite",
-      "Role-based access"
+      "HTML / CSS / JavaScript"
     ],
-    "done": "The README lists course registration with prerequisite and schedule checks, transcripts with GPA, faculty grading, secretary grade overrides, and admin user/course assignment tools.",
-    "next": "Phase 1 is documented as implemented; final course completion and current end-to-end test results are unconfirmed.",
-    "url": "https://github.com/rebelspike/regs-test",
-    "symbol": "REGS",
-    "art": "sand",
-    "evidence": "Public project README reviewed December 13, 2026. This is an academic prototype.",
-    "role": "Course project · Phase 1",
-    "linkLabel": "View repository"
+    "done": "Built product search and category pages, login and sign-up, cart quantity editing and removal, inventory checks, and checkout that records orders and reduces stock. Order history supports sorting by date and searching past purchases. The assignment checklist marks all grading levels complete.",
+    "next": "Coursework implementation complete. Add storefront and checkout screenshots for a quick visual tour.",
+    "url": "https://github.com/rebelspike/shopping-cart",
+    "symbol": "cart[ ]",
+    "art": "rose",
+    "evidence": "Public README completion checklist, Flask routes, checkout implementation, order-history queries, and templates reviewed December 13, 2026. The application was not re-run during this portfolio update.",
+    "role": "Individual database project",
+    "linkLabel": "View shopping-cart repository"
   },
   {
     "id": "mini-shell",

@@ -24,7 +24,7 @@ The project details explain what is built, next steps, your role, a public link,
 
 ## Selection and status notes
 
-Reviewed December 13, 2026. Featured public repositories include GW Planner releases, CipherDrop, REGS, Mini-Shell, VEX robotics, the Arduino smart car, and the M5Stack clock. Peach Supra is included from prior development history; its latest repository state was inaccessible. Wi-Fi research is retained from the original portfolio. Multi-University Planner is explicitly a proposal.
+Reviewed December 13, 2026. REGS links to the integrated Phase 2 project in `rebelspike/db-project`, replacing the incomplete Phase 1 prototype. Shopping Cart is included as a completed individual database assignment. Both entries describe course-project completion, not a new production deployment. Featured public repositories include GW Planner releases, CipherDrop, the completed Phase 2 student portal, Shopping Cart, Mini-Shell, VEX robotics, the Arduino smart car, and the M5Stack clock. Peach Supra is included from prior development history; its latest repository state was inaccessible. Wi-Fi research is retained from the original portfolio. Multi-University Planner is explicitly a proposal.
 
 Template-based examples, library copies, empty repositories, and small lab repos were omitted from the featured collection. Mini-Shell includes a course-provided framework and tests; the portfolio describes the student implementation.
 
